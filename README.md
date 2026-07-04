@@ -1,0 +1,2 @@
+# compare
+for my self
